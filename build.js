@@ -1,0 +1,1 @@
+const fs=require('fs');const path=require('path');const out='dist';fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(out,{recursive:true});for(const f of ['index.html','styles.css','app.js','manifest.webmanifest']) fs.copyFileSync(f,path.join(out,f));console.log('static build complete');
